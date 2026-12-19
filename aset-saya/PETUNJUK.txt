@@ -1,0 +1,16 @@
+TARUH ASET ASLI DI FOLDER INI
+
+1. Unggah file gambar ke folder aset-saya ini (nama file bebas).
+2. Beri tahu saya nama file untuk tiap isi, misalnya:
+   - arwana.png = Ikan Arwana
+   - spritesheet.png = karakter pemain
+   - latar-sungai.png = latar FPP Sungai
+3. Saya akan memotong, mengubah ukuran, dan menaruhnya ke public/.
+
+UKURAN YANG DIPAKAI GAME
+- Ikan (60): PNG 256x256, latar transparan (latar putih boleh, dihapus otomatis)
+- Latar FPP (3): portrait 752x1392 (sungai, pantai, laut)
+- Spritesheet karakter: 3 kolom x 4 baris, urutan baris: bawah, atas, kanan, kiri;
+  urutan kolom: Idle, Walk 1, Walk 2. Ukuran sekarang 480x720 (sel 160x180).
+- Peta dunia (3): 1392x752 (sungai, pantai, laut)
+- Ikon PWA: 192x192, 512x512, 512x512 maskable
